@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 44" preserveAspectRatio="none">
+ <defs>
+  <linearGradient id="ice" x2="0" y2="1">
+   <stop stop-color="#fff"/><stop offset=".18" stop-color="#eef8ff"/><stop offset=".34" stop-color="#a9c8df"/><stop offset=".54" stop-color="#d2e8f3" stop-opacity=".84"/><stop offset="1" stop-color="#f1fbff" stop-opacity=".38"/>
+  </linearGradient>
+  <filter id="texture" x="-5%" y="-15%" width="110%" height="140%">
+   <feTurbulence type="fractalNoise" baseFrequency=".19 .31" numOctaves="3" result="noise"/>
+   <feDisplacementMap in="SourceGraphic" in2="noise" scale="2.3" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+ </defs>
+ <g filter="url(#texture)">
+  <path fill="url(#ice)" d="M2 36Q-1 15 6 10C12 4 18 7 26 4S41 4 48 6C66 12 70 2 89 7Q97 10 114 10L128 12C112 13 111 11 99 13S85 11 70 14Q62 15 58 13C49 10 46 14 43 13Q40 14 39 22L37 32 35 18Q35 12 30 14Q24 14 23 19L21 25 19 17Q18 12 12 16Q7 17 6 27L4 41ZM188 12Q205 7 223 9C240 11 249 1 264 5S285 6 294 4Q318 1 318 20L316 36Q313 14 306 15L301 14Q297 13 296 19L294 29 292 17Q292 12 283 14Q273 16 265 13T240 13L231 14Q228 14 227 22L225 15Q224 13 218 13Z"/>
+  <path fill="#fff" opacity=".84" d="M5 13Q9 5 26 5Q40 1 51 8Q40 5 29 7Q13 7 5 13M239 8Q252 1 267 6Q254 4 239 8M285 7Q312-1 316 13Q309 4 285 7"/>
+ </g>
+</svg>
